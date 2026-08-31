@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493839428386",
+    "project_id": "parakelana-kasir",
+    "storage_bucket": "parakelana-kasir.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493839428386:android:5f5074d9baf9afdcd5937b",
+        "android_client_info": {
+          "package_name": "com.parakelana.parakelana_kasir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOyoWTsSWLAt-5IkafVzxJ_BASyHGsxAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
